@@ -41,6 +41,8 @@
         <script src="{{ theme }}/js/confirm.js" defer></script>
 
         {% block extra_headers %}{% endblock %}
+        <script>window.goatcounter = { path: (p) => location.host + p };</script>
+        <script data-goatcounter="https://analytics.gijs6.nl/count" async src="//analytics.gijs6.nl/count.js"></script>
     </head>
 
     <body class="app {% block body_class %}{% endblock %}">
